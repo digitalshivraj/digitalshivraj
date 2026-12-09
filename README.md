@@ -69,6 +69,33 @@ A premium, senior-friendly medication and health companion app built solo, desig
 - **Accessibility-first design** — large touch targets, high-contrast modes, and voice-first interaction patterns throughout
 - **Stack:** JavaScript · Firebase (Hosting + backend)
 
+### 📈 All Rounder (TradeHub) — Forex Trader Super App *(Private — commercial)*
+*Pilot live · built with a broker partner*
+
+One platform for a forex trader's whole day, with a matching admin console where every trader-facing option has a backend control.
+
+- **17 trader modules:** education and live classes, broker hub, in-platform account opening, MT5 terminal, copy trading across brokers, indicators, AI trading journal, news calendar, free tools, KYC and support
+- **IB Client Book:** a master IB sees every client across every broker in one place: accounts, lots, deposits and withdrawals, equity, open trades and estimated income per broker model
+- **White-label:** IB partners run their own traders on their own branded link
+- **Stack:** Postgres · Hetzner · MT5 integration
+
+### 🔁 PipRoute — TradingView to MT5 Signal Bridge *(Private — commercial)*
+*Formerly MT5 Relay · first client onboarding*
+
+Takes a buy or sell alert from any TradingView indicator and places the same trade, with stop loss and take profit, on the trader's own MT5 account.
+
+- **One alert, many accounts:** copy-trading fan-out from one strategy key to follower accounts, each with its own sizing
+- **Prop-firm shield:** daily loss, max drawdown, max daily trades and news blackout limits enforced before an order is sent
+- **Stack:** FastAPI · Postgres · MQL5 Expert Advisor · Hetzner
+
+### 🏦 [Ledger Broker CRM](https://github.com/digitalshivraj/ledger-crm) — Forex Broker Back-Office Prototype
+*[Live Demo](https://ledger-crm-pi.vercel.app) · sample data only*
+
+Back-office CRM prototype for a forex broker: Copilot, Action Center, 32 documented business rules and a 7-level IB tree.
+
+- **Rules written to be tested:** each business rule is documented with how it fails, the failure message, and the silent bug it prevents
+- **Stack:** HTML · JavaScript · Vercel
+
 ### 📊 [MIDAS](https://github.com/digitalshivraj/MIDAS) — Algorithmic Trading System (XAUUSD)
 Institutional-style ensemble trading system: Kalman Filter, Discrete Wavelet Transform, Hidden Markov Model regime detection, Hurst Exponent, and order-flow analysis feeding an XGBoost gatekeeper with Kelly Criterion position sizing.
 
@@ -91,8 +118,14 @@ Most of my repositories are private because they are client work or commercial p
 | **Campaign management system** | War-room dashboard with booth-level tracking, plus a field worker mobile app with role-based access, in Marathi and English | Vercel | Client demo live |
 | **Devdoot** | Doctor booking and patient waiting-queue platform | Supabase | In build |
 | **JanSeva** | Citizen-service CRM for an elected representative's office | Supabase | Built |
-| **MT5 Relay** | Bridge that sends TradingView signals to MetaTrader 5 | Python | In build |
 | **PDF Editor** | Edits PDF text while keeping the original font, with bulk find and replace | FastAPI · PyMuPDF | Built |
+| **Hospital Management System** | Mobile-first HMS for small hospitals and clinics: OPD tokens, prescriptions, pharmacy, lab, billing and nursing/IPD | Vercel | Demo live |
+| **AI voice call agent platform** | Multi-tenant platform where each company configures its own voice agent for multilingual calls | AI voice agent | In build |
+| **Lodge guest register** | Digital guest register for lodges with real-time monitoring screens for police stations, in English and Marathi | Vercel | Demo live |
+| **NGO citizen-service platform** | Bilingual website with chatbot, member registration with ID cards, directory of about 59 government schemes, grievance tracking and appointment booking | Next.js 15 · Supabase · Vercel | Built for a client |
+| **Water purifier store** | Online store with full payment, part payment and cash on delivery at checkout, plus blog pages built for SEO | WordPress · WooCommerce · Razorpay | Built for a client |
+| **[Kingmaker Enterprises website](https://github.com/digitalshivraj/kingmaker-website)** | Bilingual (English and Marathi) multi-page company site, live at [kingmakerenterprises.in](https://kingmakerenterprises.in) | Astro · GitHub Pages | Live |
+| **Multi-LLM router** | Routes planning and review to Claude and routine work to cheaper or free models to cut token use | LiteLLM · Ollama | Personal tooling |
 
 ---
 
@@ -102,10 +135,10 @@ Most of my repositories are private because they are client work or commercial p
 `Multi-Agent Systems` `Agent Orchestration` `LLM Integration (Claude API)` `Prompt Engineering` `Human-in-the-Loop Guardrails` `Agent Memory & State Design` `Band SDK` `n8n`
 
 **Backend & Data**
-`Python` `Postgres` `Supabase` `REST APIs` `Webhooks` `Google Sheets API` `SQL`
+`Python` `FastAPI` `Postgres` `Supabase` `Row-Level Security` `REST APIs` `Webhooks` `Google Sheets API` `SQL` `MQL5`
 
 **Frontend & Deployment**
-`Next.js` `React` `TypeScript` `JavaScript` `Vercel` `Git`
+`Next.js` `React` `Astro` `TypeScript` `JavaScript` `WordPress / WooCommerce` `Vercel` `Hetzner` `Cloudflare Tunnel` `Git`
 
 **GTM & Growth**
 `Cold Outreach Systems` `Email Deliverability (SPF/DKIM/DMARC)` `Google Ads` `Meta Ads` `LinkedIn Ads` `GA4` `SEO/GEO/AEO` `Funnel Analytics` `HubSpot` `CRM`
@@ -129,6 +162,7 @@ I ran forensic walk-forward backtesting against realistic transaction costs (spr
 ## Currently
 
 - 🚀 Building **Streakstone**, a lead qualification platform for businesses that run lead ads
+- 🚀 Onboarding the first client on **PipRoute**, and running the **All Rounder (TradeHub)** pilot with a broker partner
 - 🚀 Shipped **OutreachOS** for the Band of Agents Hackathon (June 12–19, 2026)
 - 🎯 Open to **GTM Engineer / AI Automation Specialist** roles — India-based or remote globally
 - 📬 [chincholkar.shivraj1@gmail.com](mailto:chincholkar.shivraj1@gmail.com)
