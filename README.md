@@ -17,10 +17,10 @@ I build the systems that find, qualify and convert customers: AI outreach, lead 
 | Your problem | What I build | Proof |
 |---|---|---|
 | Cold outreach that gets no replies or damages your sender reputation | Outreach systems that research the prospect, write the email and pass it through a compliance check before anything is sent | [OutreachOS](https://github.com/digitalshivraj/outreachos), Headliner |
-| Ad leads that never pick up the phone | Lead verification on WhatsApp, scoring, follow-up reminders for the sales team, and outcomes reported back to the ad platform | [Streakstone](https://streakstone.com) |
+| Ad leads that never pick up the phone | Lead verification on WhatsApp, scoring, follow-up reminders for the sales team, and outcomes reported back to the ad platform | [Streakstone](https://streakstone.com), [lead-checks](https://github.com/digitalshivraj/lead-checks) |
 | A team running on spreadsheets and WhatsApp groups | CRMs and operations platforms with roles, dashboards and reports | Mahima One, Parichay, Ledger CRM |
-| Repetitive work done by hand every day | Automations on n8n and the Claude API, always with a human approval step | Headliner, Parichay |
-| A website that brings no enquiries | Websites built for search and for AI answers, plus Google and Meta ads with proper tracking | Citeloop, client sites |
+| Repetitive work done by hand every day | Automations on n8n and the Claude API, always with a human approval step | Headliner, Parichay, [PDF Editor](https://github.com/digitalshivraj/pdf-editor) |
+| A website that brings no enquiries | Websites built for search and for AI answers, plus Google and Meta ads with proper tracking | [AI citation checker](https://github.com/digitalshivraj/ai-citation-checker), Citeloop, client sites |
 
 **How I work:** you describe the problem, I send a written scope and price, and you get a working link to test before anything moves to a paid server.
 
@@ -40,7 +40,7 @@ Most of my repositories are private because they are client work or commercial p
 A form fill is not a buyer. Streakstone checks every Meta, Google and website lead the moment it arrives, talks to the person on WhatsApp, and sends only the real ones to the sales team. Appointments are verified before they are counted.
 
 - **Built around real cost per real lead**, replacing the ad platform's count of every submitted form
-- **Six checks on every lead:** real mobile number, not a duplicate, inside the service area, real text in the answers, not a test lead, filled at human speed
+- **Six checks on every lead:** real mobile number, not a duplicate, inside the service area, real text in the answers, not a test lead, filled at human speed. The checks are open: [lead-checks](https://github.com/digitalshivraj/lead-checks)
 - **WhatsApp verification runs live** on approved templates, in Marathi, Hindi, English and Arabic, and lead outcomes are reported back to Meta so the ads learn which leads were good. AI voice calling is built and tested, not yet switched on
 - **Made for the sales team:** good leads reach them on WhatsApp or a sheet, with a reminder at each follow-up time
 - **Self-serve onboarding** lets one operator run many client accounts. It runs on live ad leads for its first two businesses
@@ -97,7 +97,7 @@ A patient takes an OPD token from home, watches the live queue on the phone and 
 - **Health guides** written for search, and a WhatsApp helper for choosing the right doctor
 - **Stack:** Supabase (Postgres) · Cloudflare
 
-#### CareSync: senior medication and health companion app *(Private)*
+#### CareSync: senior medication and health companion app *(Public)*
 
 A senior-friendly medication and health companion app built solo, designed for accessibility-first use by elderly users and their caregivers.
 
@@ -119,7 +119,7 @@ Full-stack coaching dashboard built and deployed solo in 6 weeks.
 
 ### AI research and tooling
 
-#### Local LLM lab: a strong open model, run and adapted on a home PC *(In progress)*
+#### [Local LLM lab](https://github.com/digitalshivraj/local-llm-lab): a strong open model, run and adapted on a home PC *(Public, in progress)*
 *Started December 2026*
 
 A learning build on a desktop with no graphics card (Core i5-14600K, 16 GB RAM), to work through the whole process of making a model useful: running it, measuring it, giving it knowledge and tuning it.
@@ -130,7 +130,7 @@ The plan, in order:
 - **Measure:** a fixed set of 30 to 50 tasks, so every change is compared against a baseline
 - **Adapt:** instructions and my own documents first, LoRA fine-tuning on a free cloud GPU last
 
-**Status:** setup stage. Notes and results will be published here as the build moves.
+**Status:** setup stage. Notes and results go into the [repository](https://github.com/digitalshivraj/local-llm-lab) as the build moves.
 
 ### Trading and fintech
 
@@ -184,7 +184,8 @@ These are not shown above. All are private unless a link is given. Happy to walk
 | **Broker back-office CRM** | Clickable prototype of a forex broker CRM with a multi-level IB commission engine, admin panel and client portal | Web prototype | Prototype in client review |
 | **Campaign management system** | War-room dashboard with booth-level tracking, plus a field worker mobile app with role-based access, in Marathi and English | Vercel | Client demo live |
 | **JanSeva** | Citizen-service CRM for an elected representative's office | Supabase | Built |
-| **PDF Editor** | Edits PDF text while keeping the original font, with bulk find and replace | FastAPI · PyMuPDF | Built |
+| **[PDF Editor](https://github.com/digitalshivraj/pdf-editor)** | Edits PDF text while keeping the original font, with bulk find and replace | FastAPI · PyMuPDF | Public |
+| **[AI citation checker](https://github.com/digitalshivraj/ai-citation-checker)** | Asks ChatGPT, Claude and Perplexity your customers' questions and counts who gets cited: you or a competitor | Python | Public |
 | **Hospital Management System** | Mobile-first HMS for small hospitals and clinics: OPD tokens, prescriptions, pharmacy, lab, billing and nursing/IPD | Vercel | Demo live |
 | **AI voice call agent platform** | Multi-tenant platform where each company configures its own voice agent for multilingual calls | AI voice agent | In build |
 | **Lodge guest register** | Digital guest register for lodges with real-time monitoring screens for police stations, in English and Marathi | Vercel | Demo live |
@@ -220,7 +221,7 @@ Earlier, I built and formally closed a three-phase algorithmic trading research 
 
 - **MIDAS:** a 5-model mathematical ensemble: Kalman Filter (trend extraction), Discrete Wavelet Transform (multi-resolution signal decomposition), Hidden Markov Model (regime detection), Hurst Exponent (trend-vs-mean-reversion classification), and an Order Flow Analyzer, fed into an XGBoost gatekeeper for trade filtering with Kelly Criterion position sizing.
 - **APEX:** a Transformer-based forecaster predicting short-horizon price movement directly from sequence data. Diagnosed and fixed a critical failure mode here: the model was trading on randomly-initialized weights due to a checkpoint load failure, and separately, MSE loss on a near-zero-mean target was incentivizing the model to always predict near-zero (the "safe" loss-minimizing answer, not a useful signal).
-- **ARIA:** a regime-adaptive reinforcement learning system using PPO agents conditioned on detected market regime.
+- **[ARIA](https://github.com/digitalshivraj/ARIA-V1):** a regime-adaptive reinforcement learning system using PPO agents conditioned on detected market regime.
 
 I ran forensic walk-forward backtesting against realistic transaction costs (spread, slippage, commission) across 5 folds. Result: directional AUC of 0.5022, statistically indistinguishable from a coin flip, and negative net return per trade after friction in all 5 folds. I formally closed the program rather than keep iterating on reward functions or model architecture once the underlying premise (predictable short-term direction) failed to hold under honest evaluation. I treat the kill decision as seriously as the build decision.
 
